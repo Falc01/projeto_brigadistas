@@ -1,3 +1,6 @@
+# Agents & Internal Memory
+.agents/
+
 # Environments & Caches
 .env
 .env.local
