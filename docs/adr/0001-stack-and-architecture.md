@@ -2,7 +2,7 @@
 
 - **Status**: Aprovado
 - **Data**: 16 de Agosto de 2026
-- **Decisores**: João Spinola Falcão & Supervisor Residente
+- **Decisores**: João Spinola Falcão & Supervisor Residente (Assistente IA de Engenharia)
 
 ---
 
